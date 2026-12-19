@@ -9,12 +9,12 @@ At the request of the reviewers, we have provided all the traditional encoder co
 | Parameter | Meaning | Explanation |
 | --- | --- | --- |
 | $qp$ | Quantization parameter value of the last (highest) enhancement layer | Sets the overall bitrate range of one R–D point and serves as the reference QP of all layers |
-| $\Delta qp$ | Quantization step between two neighbouring layers | The QP of a lower layer is $qp+k\cdot\Delta qp$ ($k\ge 0$); a positive value means a coarser lower layer and thus a lower bitrate. Some steps are skipped in the mixed setting |
+| $\Delta qp$ | Quantization step between two neighbouring layers | The QP of a lower layer is $qp+k\cdot\Delta qp$ ($k\ge 0$); a positive value means a coarser lower layer and thus a lower bitrate.|
 | $H\times W$ | Original image resolution | Height $\times$ width of the input image |
 | $s$ | Downsampling ratio | The current layer is coded at $H/s \times W/s$; $s=1$ means the original resolution |
 | $i$ | Layer index | Layer 0 is the lowest layer and the last layer is the highest (last enhancement) layer |
 | $input_i$ | Input of layer $i$ | YUV file of layer $i$ at resolution $H/s \times W/s$ |
-| $rec_i$, $rec$ | Reconstruction | SHM writes one reconstruction file per layer ($rec_i$); VTM writes a single file ($rec$) containing all layers |
+| $rec_i$, $rec$ | Reconstruction | SHM writes one reconstruction file per layer ($rec_i$); VTM writes one reconstruction file per layer ($reci$).|
 
 In all commands below, $qp$ denotes the QP of the last enhancement layer, $H$ and $W$ denote the original resolution, `input_i.yuv` is the input of layer $i$, and `rec_i.yuv` / `rec.yuv` are the reconstruction files.
 

@@ -13,15 +13,39 @@ At the request of the reviewers, we have provided all the traditional encoder co
 
 ## Encoder commands
 ### SHM
-1. Two-layer Spatial Setting
+**1. Two-layer Spatial Setting**
 
-The $s$ is set to 1.5 and 2.0, and ΔQP is set to $--2$, which corresponds to SHVC CTC.
+The $s$ is set to 1.5 and 2.0, and ΔQP is set to $-2$, which corresponds to SHVC CTC.
 
 
 
-2. Two-layer Quality Setting
+**2. Two-layer Quality Setting**
 
 ΔQP is set to $4$, which corresponds to SHVC CTC.
 
+**3. Three-layer Spatial Setting**
+
+**4. 8-layer Spatial Setting**
+
+**5. 8-layer Quality Setting**
+
+**6. 8-layer Mixed Setting**
+
 
 ### VTM
+**1. Two-layer Spatial Setting**
+
+The $s$ is set to 1.5 and 2.0, and ΔQP is set to $-2$, which corresponds to SHVC CTC.
+
+
+**2. Two-layer Quality Setting**
+
+ΔQP is set to $4$, which corresponds to SHVC CTC.
+
+**3. Three-layer Spatial Setting**
+
+**4. 8-layer Spatial Setting**
+
+**5. 8-layer Quality Setting**
+
+**6. 8-layer Mixed Setting**

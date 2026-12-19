@@ -45,7 +45,7 @@ For $s=2.0$, replace $H/1.5$ and $W/1.5$ by $H/2$ and $W/2$; all other parameter
 
 **2. Two-layer Quality Setting**
 
-$\Delta qp$ is set to 2, which corresponds to SHVC CTC.
+$\Delta qp$ is set to 4, which corresponds to SHVC CTC.
 
 | Layer $i$ | $s$ | Height $\times$ Width | QP |
 | --- | --- | --- | --- |
@@ -209,7 +209,7 @@ For $s=2.0$, replace $H/1.5$ and $W/1.5$ by $H/2$ and $W/2$; all other parameter
 
 **2. Two-layer Quality Setting**
 
-$\Delta qp$ is set to 2, which corresponds to SHVC CTC.
+$\Delta qp$ is set to 4, which corresponds to SHVC CTC.
 
 | Layer $i$ | $s$ | Height $\times$ Width | QP |
 | --- | --- | --- | --- |

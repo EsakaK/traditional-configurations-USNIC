@@ -6,8 +6,8 @@ At the request of the reviewers, we have provided all the traditional encoder co
 ## Explanation of parameters
 | Parameter | Meaning | Explanation |
 | --- | --- | --- |
-| QP | Encoder quantization parameter | Determines the overall bitrate range |
-| ΔQP | Relative quantization step size | Determines the relative bitrate change between layers |
+| QP | Encoder quantization parameter for the last enhancement layer | Determines the overall bitrate range |
+| ΔQP | Relative quantization step size | Determines the relative bitrate change between layers. A positive value indicates a reduction in bit rate. |
 | HxW | Height x Width | Original image resolution |
 | $s$ | Downsampling ratio | Downsampling ratio for the height and width of the current layer relative to the original image |
 
@@ -15,11 +15,13 @@ At the request of the reviewers, we have provided all the traditional encoder co
 ### SHM
 1. Two-layer Spatial Setting
 
-The scale_ratio is set to 1.5 and 2.0.
+The $s$ is set to 1.5 and 2.0, and ΔQP is set to $--2$, which corresponds to SHVC CTC.
 
 
 
 2. Two-layer Quality Setting
+
+ΔQP is set to $4$, which corresponds to SHVC CTC.
 
 
 ### VTM
